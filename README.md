@@ -39,6 +39,7 @@ Reset power USB in mikrotik
 -->
 
 ### **WORK IN PROGRESS**
+- (@GermanBluefox) The port of the MikroTik router (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 - (copilot) Adapter requires node.js >= 22.19.0 now
 - (iobroker-bot) Adapter requires node.js >= 20 now.
 - (copilot) Adapter requires admin >= 7.7.22 now
