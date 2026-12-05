@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "mikrotik",
-    "version": "1.2.1",
+    "version": "1.3.0",
     "news": {
+      "1.3.0": {
+        "en": "The port of the MikroTik router (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)\nAdapter requires node.js >= 22.19.0 now\nAdapter requires admin >= 7.7.22 now\nAdapter requires js-controller >= 6.0.11 now",
+        "de": "Der Port des MikroTik-Routers (`native.port`) wird von js-controller 8 nicht mehr als von der Instanz benutzter Port aufgeführt (`common.declareUsedResources: false`)\nDer Adapter benötigt jetzt node.js >= 22.19.0\nDer Adapter benötigt jetzt admin >= 7.7.22\nDer Adapter benötigt jetzt js-controller >= 6.0.11",
+        "ru": "Порт маршрутизатора MikroTik (`native.port`) больше не указывается js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)\nТеперь адаптеру требуется node.js >= 22.19.0\nТеперь адаптеру требуется admin >= 7.7.22\nТеперь адаптеру требуется js-controller >= 6.0.11",
+        "pt": "A porta do roteador MikroTik (`native.port`) não é mais listada pelo js-controller 8 como porta usada pela instância (`common.declareUsedResources: false`)\nO adaptador agora requer node.js >= 22.19.0\nO adaptador agora requer admin >= 7.7.22\nO adaptador agora requer js-controller >= 6.0.11",
+        "nl": "De poort van de MikroTik-router (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)\nDe adapter vereist nu node.js >= 22.19.0\nDe adapter vereist nu admin >= 7.7.22\nDe adapter vereist nu js-controller >= 6.0.11",
+        "fr": "Le port du routeur MikroTik (`native.port`) n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (`common.declareUsedResources: false`)\nL'adaptateur nécessite désormais node.js >= 22.19.0\nL'adaptateur nécessite désormais admin >= 7.7.22\nL'adaptateur nécessite désormais js-controller >= 6.0.11",
+        "it": "La porta del router MikroTik (`native.port`) non è più elencata da js-controller 8 come porta usata dall'istanza (`common.declareUsedResources: false`)\nL'adattatore ora richiede node.js >= 22.19.0\nL'adattatore ora richiede admin >= 7.7.22\nL'adattatore ora richiede js-controller >= 6.0.11",
+        "es": "El puerto del router MikroTik (`native.port`) ya no aparece en js-controller 8 como puerto usado por la instancia (`common.declareUsedResources: false`)\nEl adaptador ahora necesita node.js >= 22.19.0\nEl adaptador ahora necesita admin >= 7.7.22\nEl adaptador ahora necesita js-controller >= 6.0.11",
+        "pl": "Port routera MikroTik (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false`)\nAdapter wymaga teraz node.js >= 22.19.0\nAdapter wymaga teraz admin >= 7.7.22\nAdapter wymaga teraz js-controller >= 6.0.11",
+        "uk": "Порт маршрутизатора MikroTik (`native.port`) більше не вказується js-controller 8 як порт, який використовує екземпляр (`common.declareUsedResources: false`)\nТепер адаптеру потрібен node.js >= 22.19.0\nТепер адаптеру потрібен admin >= 7.7.22\nТепер адаптеру потрібен js-controller >= 6.0.11",
+        "zh-cn": "js-controller 8 不再将 MikroTik 路由器的端口（`native.port`）列为实例使用的端口（`common.declareUsedResources: false`）\n适配器现在需要 node.js >= 22.19.0\n适配器现在需要 admin >= 7.7.22\n适配器现在需要 js-controller >= 6.0.11"
+      },
       "1.2.1": {
         "en": "Default value for commands.add_firewall has been corrected [#138]\nSome issues reported by adapter-checker have been fixed\nTesting for node.js 22 has been added\nDependencies have been updated",
         "de": "Standardwert für commands.add_firewall wurde korrigiert [#138]\nEinige von Adapter-Checker gemeldete Probleme wurden behoben\nTests für node.js 22 wurden hinzugefügt\nAbhängigkeiten wurden aktualisiert",
@@ -80,19 +93,6 @@
         "pl": "zmieniono polecenie parsowania RAW\ndodano czas ostatniego łącza do interfejsu i czas wyłączenia ostatniego łącza do interfejsu",
         "zh-cn": "更改了解析RAW命令\n为接口添加了上次链接时间和上次链接时间",
         "uk": "змінена команда аналізу RAW\nдодано час останнього підключення та час останнього відключення зв’язку до інтерфейсу"
-      },
-      "1.0.12": {
-        "en": "fixed error symb",
-        "de": "fixed error symb",
-        "ru": "fixed error symb",
-        "pt": "fixed error symb",
-        "fr": "fixed error symb",
-        "nl": "fixed error symb",
-        "it": "simbolo di errore corretto",
-        "es": "símbolo de error arreglado",
-        "pl": "naprawiono symbol błędu",
-        "uk": "виправлена ​​помилка симв",
-        "zh-cn": "固定错误符号"
       }
     },
     "titleLang": {
