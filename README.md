@@ -1,6 +1,5 @@
 ![Logo](admin/mikrotik_admin.png)
-ioBroker MikroTik Router adapter
-=================
+# ioBroker MikroTik Router adapter
 ![Number of Installations](http://iobroker.live/badges/mikrotik-installed.svg)
 ![Number of Installations](http://iobroker.live/badges/mikrotik-stable.svg)
 [![NPM version](http://img.shields.io/npm/v/iobroker.mikrotik.svg)](https://www.npmjs.com/package/iobroker.mikrotik)
@@ -37,6 +36,9 @@ Reset power USB in mikrotik
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (@GermanBluefox) Issues reported by repository checker have been fixed (#332)
+
 ### 1.3.0 (2026-12-05)
 - (@GermanBluefox) The port of the MikroTik router (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 - (copilot) Adapter requires node.js >= 22.19.0 now
@@ -65,7 +67,7 @@ Reset power USB in mikrotik
 
 The MIT License (MIT)
 
-Copyright (c) 2024-2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>
+Copyright (c) 2024-2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2021-2022 instalator <vvvalt@mail.ru>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
