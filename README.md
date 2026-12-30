@@ -33,6 +33,9 @@ Reset power USB in mikrotik
 *The created objects are not deleted automatically when deleted in the router.*
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 <!--
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
